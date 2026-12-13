@@ -2,9 +2,9 @@
   "name": "my-parspack-placeholder",
   "version": "1.0.0",
   "description": "Placeholder for initial deployment",
-  "main": "index.js",
+  "main": "app.js",
   "scripts": {
-    "start": "node -e \"require('http').createServer((req, res) => res.end('Placeholder server is running')).listen(3000, '0.0.0.0')\""
+    "start": "node app.js"
   },
   "author": "",
   "license": "ISC"
